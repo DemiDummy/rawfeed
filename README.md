@@ -6,7 +6,7 @@ Lucky Nine Auto Body takes people apart, not cars. Their boss keeps the client l
 With a rifle and a pistol, or with a katana. About four minutes. Contains blood and violence.
 
 **Play it at https://demidummy.github.io/rawfeed/** (desktop browser with WebGL 2, a real graphics card, mouse and keyboard or a gamepad.
-The first visit downloads about 95 MB.)
+The first visit downloads about 97 MB.)
 
 An early version.
 
